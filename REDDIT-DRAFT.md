@@ -18,7 +18,7 @@ kinetictype is one offline Rust binary: a JSON timeline spec in (text lines, tim
 Honest numbers, measured on a small VM (in the README):
 - 4.8x fewer tokens than hand-written Remotion code (116 vs 553 tokens, chars/4)
 - But AV1 via rav1e is SLOW: ~40 s to encode a 3 s 720p clip (0.44 s/frame, no SIMD). A 1 s 480p clip takes ~5.6 s. I publish the full benchmark table, including the with-SIMD numbers.
-- Peak RSS ~744 MB at 720p (rav1e lookahead). No H.264, no audio in v1, Latin text only.
+- Peak RSS ~309 MiB at 720p (rav1e lookahead dominates; frames stream, none are all held — was ~744 MB before the streaming fix). No H.264, no audio in v1, Latin text only.
 
 Repo: https://github.com/creatorops-studio/kinetictype (MIT, free)
 Product page: https://creatorops-studio.com/products/kinetictype
