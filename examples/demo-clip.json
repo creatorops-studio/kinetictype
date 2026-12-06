@@ -1,0 +1,1 @@
+{"background":"#0B0B0F","duration_ms":1000,"font":"examples/fixtures/Lato-Regular.ttf","fps":30,"height":854,"lines":[{"animation":"fade","bold":true,"color":"#FFFFFF","end_ms":1000,"size":96,"start_ms":0,"text":"HELLO","x":"center","y":400}],"title":"Demo clip","width":480}

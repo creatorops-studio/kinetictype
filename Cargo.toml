@@ -1,0 +1,27 @@
+[package]
+name = "kinetictype"
+version = "0.1.0"
+edition = "2021"
+description = "Free open-source kinetic typography & Shorts video engine CLI for AI agents — render animated text to MP4 (AV1) from one JSON timeline spec, offline, in Rust. MCP server included."
+license = "MIT"
+homepage = "https://creatorops-studio.com"
+repository = "https://github.com/creatorops-studio/kinetictype"
+
+[dependencies]
+clap = { version = "4.6.10", features = ["derive"] }
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.154"
+fontdue = "0.9"
+tiny-skia = "0.11"
+rav1e = { version = "0.8", default-features = false, features = ["threading"] }
+png = "0.17"
+libc = "0.2"
+
+[dev-dependencies]
+serde_json = "1.0.154"
+
+[profile.release]
+strip = true
+lto = "fat"
+codegen-units = 1
+opt-level = 3

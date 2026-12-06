@@ -1,0 +1,1 @@
+{"background":"#0B0B0F","duration_ms":3000,"font":"examples/fixtures/Lato-Regular.ttf","fps":30,"height":1280,"lines":[{"animation":"typewriter","bold":false,"color":"#FFFFFF","end_ms":3000,"size":64,"start_ms":0,"text":"Simplicity is the soul of efficiency.","x":"center","y":640}],"title":"Quote","width":720}
