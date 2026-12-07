@@ -81,7 +81,7 @@ Tools: `render_preview` (one PNG frame, base64, capped at 8 MiB), `render_video`
 
 ## Benchmarks
 
-Measured on this VM (1.5 shared CPUs, release binary `kinetictype` 2,462,496 B, sha256 `b6770ac2c8b7d91303b9eda71653df4bd986cc459216e30b3b6159ef2f9afce1`), mean of 3 runs, default clip `examples/title-card.json` (720x1280, 30 fps, 3 s, 90 frames):
+Measured on this VM (1.5 shared CPUs, release binary `kinetictype` 2,458,960 B, sha256 `c99ff4749786a29e73dc2e7ca820db6fec4926597dba137abbd032afe055ac3e`), mean of 3 runs, default clip `examples/title-card.json` (720x1280, 30 fps, 3 s, 90 frames):
 
 | Metric | Value |
 |---|---|
@@ -90,7 +90,8 @@ Measured on this VM (1.5 shared CPUs, release binary `kinetictype` 2,462,496 B, 
 | Total render + encode | 40,560 ms (~41 s for a 3 s clip) |
 | Cold start (`--version`) | ~3–9 ms (9 / 3 / 3 ms) |
 | Peak RSS | 316,520 KiB (~309 MiB, rav1e lookahead dominates; frames stream, none are all held — was ~744 MB before the streaming fix, audit run-1) |
-| Binary | 2,462,496 B |
+| Binary | 2,458,960 B |
+| Tests | 39/39 (`cargo test`, debug + release) |
 | Token saving | **4.8x** (spec 105 + command 11 = 116 tokens vs hand-written Remotion 553 tokens; tokens ≈ chars/4, see `benches/remotion-code.tsx` and `scripts/gen_bench_dump.py`) |
 
 Shorter / smaller is much faster: the 1 s 480x854 demo clip (`examples/demo-clip.json`, 30 frames) encodes in ~5.6 s (0.19 s/frame).
