@@ -24,7 +24,7 @@ cargo install --git https://github.com/creatorops-studio/kinetictype
 
 Or download the `kinetictype` binary from the [v0.1.0 release](https://github.com/creatorops-studio/kinetictype/releases/tag/v0.1.0) (Linux x86_64). Single static binary, no runtime dependencies.
 
-## Quick start
+## Quickstart (1 minute)
 
 ```sh
 # 1. Validate the spec (fast, free) — 90 frames, 2 lines
